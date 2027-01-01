@@ -1,0 +1,6 @@
+# Profiles hold sign-in data: never commit them
+profiles/
+accounts.txt
+*.exe
+*.ico
+*.lnk
